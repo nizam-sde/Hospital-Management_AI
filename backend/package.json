@@ -1,0 +1,17 @@
+{
+  "name": "hospital-backend",
+  "version": "1.0.0",
+  "description": "backend server of hospital",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
